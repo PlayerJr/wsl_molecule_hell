@@ -1,0 +1,12 @@
+galaxy_info:
+  author: playerjr
+  description: Database server role
+  company: MyCompany
+  license: kekw
+  min_ansible_version: 2.1
+  role_name: db_server
+  platforms:
+    - name: Debian
+      versions:
+        - all
+dependencies: []

@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+.molecule/
+*.log
+*.retry
+*.tar.gz
